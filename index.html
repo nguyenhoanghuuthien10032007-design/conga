@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tottenham Hotspur — Fanpage (Fan-made)</title>
+  <style>
+    /* Simple, vibrant but elegant color scheme inspired by Tottenham brand */
+    :root{
+      --navy:#071a3f; /* deep navy */
+      --accent:#0a84ff; /* vivid blue */
+      --gold:#f6c24e; /* warm gold for highlights */
+      --white:#ffffff;
+      --card:#f8fbff;
+      --pitch-green: linear-gradient(#1f8a2f,#1b6b23);
+    }
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; background:linear-gradient(180deg,#fcfcff 0%, #f0f7ff 100%); color:#111; margin:0}
+    header{background:var(--navy); color:var(--white); padding:28px 18px; display:flex;align-items:center;gap:18px}
+    header img.logo{width:72px;height:72px;border-radius:12px;background:#fff;padding:6px}
+    header h1{font-size:22px;margin:0}
+    .container{max-width:1200px;margin:28px auto;padding:0 18px}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:24px}
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(8,24,64,0.06)}
+    h2{margin:0 0 12px 0;color:var(--navy)}
+    .meta{color:#51607a;font-size:14px}
+    /* Legends and players list */
+    .people{display:flex;flex-wrap:wrap;gap:12px}
+    .person{display:flex;gap:12px;align-items:flex-start;background:#fff;padding:10px;border-radius:10px;flex:1 1 100%}
+    .person img{width:88px;height:88px;object-fit:cover;border-radius:8px}
+    .person h3{margin:0;font-size:16px}
+    .person p{margin:6px 0 0 0;font-size:13px;color:#445}
+    /* Pitch diagram (vertical) */
+    .pitch-wrap{display:flex;justify-content:center}
+    .pitch{width:320px;height:640px;background:repeating-linear-gradient(180deg,#1b7a28 0 6px,#1a6b22 6px 12px);border-radius:10px;border:6px solid #0b4a14;position:relative;box-shadow:inset 0 2px 8px rgba(0,0,0,0.15)}
+    .pitch .line{position:absolute;left:50%;transform:translateX(-50%);width:2px;background:rgba(255,255,255,0.9)}
+    .pitch .midline{top:50%;height:2px;width:60%;left:20% ;transform:none;background:rgba(255,255,255,0.9)}
+    .pitch .center-circle{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:110px;height:110px;border-radius:50%;border:3px solid rgba(255,255,255,0.9)}
+    .penalty{position:absolute;left:50%;transform:translateX(-50%);width:60%;height:110px;border-radius:6px;border:3px solid rgba(255,255,255,0.9)}
+    .penalty.top{top:8%;}
+    .penalty.bottom{bottom:8%;}
+    .goal{position:absolute;left:50%;transform:translateX(-50%);width:100px;height:18px;background:rgba(255,255,255,0.95);border-radius:4px}
+    .goal.top{top:-12px}
+    .goal.bottom{bottom:-12px}
+    .player-dot{position:absolute;width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,0.95);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--navy);box-shadow:0 4px 10px rgba(3,12,34,0.12)}
+    .player-dot img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+    /* squad list */
+    .squad-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .squad-item{display:flex;gap:12px;align-items:center;background:#fff;padding:8px;border-radius:8px}
+    .squad-item img{width:64px;height:64px;border-radius:6px;object-fit:cover}
+    /* shop */
+    .shop-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .shop-item{background:#fff;padding:10px;border-radius:8px;display:flex;gap:12px;align-items:center}
+    .shop-item img{width:96px;height:96px;object-fit:contain}
+    /* responsive */
+    @media(max-width:1000px){.grid{grid-template-columns:1fr} .squad-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/en/thumb/b/b4/Tottenham_Hotspur.svg/1024px-Tottenham_Hotspur.svg.png" alt="Tottenham badge">
+    <div>
+      <h1>Tottenham Hotspur — Fanpage (Fan-made)</h1>
+      <div class="meta">Rực rỡ nhưng sang trọng · Trang web demo HTML</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>Lịch sử & Danh hiệu</h2>
+        <p class="meta">Tóm tắt lịch sử hình thành và danh hiệu chính của câu lạc bộ.</p>
+        <div style="margin-top:12px">
+          <p><strong>Thành lập:</strong> Tottenham Hotspur Football Club (thành lập 1882) — một trong những CLB truyền thống của bóng đá Anh.</p>
+          <h3>Danh hiệu chính theo năm (tóm tắt)</h3>
+          <ul>
+            <li>Football League / First Division / Premier League: 1950–51, 1960–61</li>
+            <li>FA Cup: 1900–01, 1920–21, 1960–61, 1961–62, 1966–67, 1980–81, 1981–82, 1990–91</li>
+            <li>League Cup: 1970–71, 1972–73, 1998–99, 2007–08</li>
+            <li>European: Cup Winners Cup 1962–63; UEFA Cup/Europa League 1971–72, 1983–84, 2024–25</li>
+          </ul>
+        </div>
+
+        <hr style="margin:16px 0">
+
+        <h2>Huấn luyện viên hiện tại</h2>
+        <div class="person">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Thomas_Frank_%282024%29.jpg" alt="Thomas Frank">
+          <div>
+            <h3>Thomas Frank — Head Coach</h3>
+            <p class="meta">Bổ nhiệm: 12 June 2025 · Hợp đồng đến 2028</p>
+            <p>Tiểu sử ngắn: Thomas Frank là một HLV người Đan Mạch nổi tiếng với phong cách bóng đá tấn công, đào tạo tài năng trẻ và tổ chức kỷ luật. (Tóm tắt cho trang fanpage)</p>
+          </div>
+        </div>
+
+        <hr style="margin:16px 0">
+
+        <h2>Ngôi đền huyền thoại</h2>
+        <div class="people">
+          <!-- Son Heung-min -->
+          <div class="person" style="flex-basis:48%">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Son_Heung-min_%281%29.jpg" alt="Son Heung-min">
+            <div>
+              <h3>Son Heung-min</h3>
+              <p>Tiền đạo cánh, đội trưởng huyền thoại — đóng góp lớn cho CLB trong nhiều năm với bàn thắng, sự nhanh nhẹn và tinh thần chiến đấu.</p>
+            </div>
+          </div>
+          <!-- Harry Kane -->
+          <div class="person" style="flex-basis:48%">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Harry_Kane_2020.jpg" alt="Harry Kane">
+            <div>
+              <h3>Harry Kane</h3>
+              <p>Tiền đạo số 9 huyền thoại — chân sút ghi bàn hàng đầu, thủ lĩnh hàng công và biểu tượng của CLB trong nhiều mùa giải.</p>
+            </div>
+          </div>
+          <!-- Ledley King -->
+          <div class="person" style="flex-basis:48%">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Ledley_King_2011.jpg" alt="Ledley King">
+            <div>
+              <h3>Ledley King</h3>
+              <p>Trung vệ xuất sắc, biểu tượng phòng ngự của Spurs trong những năm 2000.</p>
+            </div>
+          </div>
+          <!-- Glenn Hoddle -->
+          <div class="person" style="flex-basis:48%">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Glenn_Hoddle.jpg" alt="Glenn Hoddle">
+            <div>
+              <h3>Glenn Hoddle</h3>
+              <p>Tiền vệ kỹ thuật, kiến tạo — một trong những cầu thủ sáng tạo nhất lịch sử CLB.</p>
+            </div>
+          </div>
+        </div>
+
+        <hr style="margin:16px 0">
+
+        <h2>Sơ đồ đội hình (mô phỏng trên sân dọc)</h2>
+        <p class="meta">Sơ đồ được vẽ theo tỉ lệ dọc, cỏ có vệt như sân Ngoại hạng Anh. Các vị trí đặt để giống sơ đồ trước trận.</p>
+        <div class="pitch-wrap" style="margin-top:12px">
+          <div class="pitch" id="pitch">
+            <div class="goal top"></div>
+            <div class="penalty top"></div>
+            <div class="center-circle"></div>
+            <div class="penalty bottom"></div>
+            <div class="goal bottom"></div>
+
+            <!-- midline horizontal -->
+            <div class="midline"></div>
+
+            <!-- Example vertical player positions (4-2-3-1) with realistic placement -->
+            <!-- Goalkeeper -->
+            <div class="player-dot" style="left:50%;top:92%" title="GK: Vicario">
+              <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Guglielmo_Vicario_2024.jpg" alt="Vicario">
+            </div>
+            <!-- Defenders -->
+            <div class="player-dot" style="left:18%;top:74%" title="LB: Ben Davies"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Ben_Davies_2023.jpg" alt="Davies"></div>
+            <div class="player-dot" style="left:38%;top:74%" title="CB: Romero"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Cristian_Romero_2022.jpg" alt="Romero"></div>
+            <div class="player-dot" style="left:62%;top:74%" title="CB: Micky van de Ven"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Micky_van_de_Ven_2022.jpg" alt="VanDeVen"></div>
+            <div class="player-dot" style="left:82%;top:74%" title="RB: Pedro Porro"><img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Pedro_Porro_2022.jpg" alt="Porro"></div>
+            <!-- Midfield -->
+            <div class="player-dot" style="left:30%;top:54%" title="CM: Pape Sarr"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Pape_Matar_Sarr_2023.jpg" alt="Sarr"></div>
+            <div class="player-dot" style="left:70%;top:54%" title="CM: James Maddison"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/James_Maddison_2022.jpg" alt="Maddison"></div>
+            <!-- Attacking midfield trio -->
+            <div class="player-dot" style="left:22%;top:36%" title="LW: Brennan Johnson"><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Brennan_Johnson.jpg" alt="Johnson"></div>
+            <div class="player-dot" style="left:50%;top:36%" title="AM: Dejan Kulusevski"><img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Dejan_Kulusevski_2021.jpg" alt="Kulusevski"></div>
+            <div class="player-dot" style="left:78%;top:36%" title="RW: Wilson Odobert"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Wilson_Odobert.jpg" alt="Odobert"></div>
+            <!-- Striker -->
+            <div class="player-dot" style="left:50%;top:18%" title="ST: Dominic Solanke"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Dominic_Solanke_2023.jpg" alt="Solanke"></div>
+          </div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <h2>Đội hình hiện tại (chọn 11 chính)</h2>
+          <div class="squad-grid">
+            <!-- We'll show 11 players with small bios -->
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Guglielmo_Vicario_2024.jpg" alt="Vicario"><div><strong>G. Vicario</strong><div class="meta">Thủ môn · Italia · Số 1</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Ben_Davies_2023.jpg" alt="Ben Davies"><div><strong>Ben Davies</strong><div class="meta">Hậu vệ trái · Xứ Wales</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/Cristian_Romero_2022.jpg" alt="Romero"><div><strong>C. Romero</strong><div class="meta">Trung vệ · Argentina</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Micky_van_de_Ven_2022.jpg" alt="Van de Ven"><div><strong>M. van de Ven</strong><div class="meta">Trung vệ · Hà Lan</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Pedro_Porro_2022.jpg" alt="Porro"><div><strong>Pedro Porro</strong><div class="meta">Hậu vệ phải · Tây Ban Nha</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Pape_Matar_Sarr_2023.jpg" alt="Pape Sarr"><div><strong>Pape M. Sarr</strong><div class="meta">Tiền vệ</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c0/James_Maddison_2022.jpg" alt="Maddison"><div><strong>James Maddison</strong><div class="meta">Tiền vệ tấn công · Số 10</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Brennan_Johnson.jpg" alt="Johnson"><div><strong>B. Johnson</strong><div class="meta">Cánh trái</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/2/26/Dejan_Kulusevski_2021.jpg" alt="Kulusevski"><div><strong>D. Kulusevski</strong><div class="meta">Tiền vệ cánh</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Wilson_Odobert.jpg" alt="Odobert"><div><strong>W. Odobert</strong><div class="meta">Cánh phải</div></div></div>
+            <div class="squad-item"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Dominic_Solanke_2023.jpg" alt="Solanke"><div><strong>D. Solanke</strong><div class="meta">Tiền đạo cắm</div></div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Danh sách huấn luyện viên (2000 → nay)</h2>
+          <div class="people">
+            <div class="person"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Jose_Mourinho_%28Porto%29.jpg" alt="Mourinho"><div><h3>Jose Mourinho</h3><p class="meta">2019–2021</p></div></div>
+            <div class="person"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Antonio_Conte_2018.jpg" alt="Conte"><div><h3>Antonio Conte</h3><p class="meta">2021–2023</p></div></div>
+            <div class="person"><img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Ange_Postecoglou_%282023%29.jpg" alt="Postecoglou"><div><h3>Ange Postecoglou</h3><p class="meta">2023–2025</p></div></div>
+            <div class="person"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Thomas_Frank_%282024%29.jpg" alt="Thomas Frank"><div><h3>Thomas Frank</h3><p class="meta">2025–present</p></div></div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Sân vận động</h2>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Tottenham_Hotspur_Stadium_2019.jpg" alt="Tottenham Stadium" style="width:100%;border-radius:8px;margin-bottom:8px;object-fit:cover">
+          <p class="meta">Tottenham Hotspur Stadium — sức chứa ~62,850, mở cửa 2019, mặt sân GrassMaster (tỉ lệ sân chuẩn 105 x 68 m).</p>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Lượng fan</h2>
+          <p class="meta">Tottenham có lượng fan quốc tế lớn: hàng chục triệu người theo dõi trên mạng xã hội. (Số liệu ước tính tùy nguồn.)</p>
+        </div>
+
+        <div class="card" style="margin-top:18px">
+          <h2>Shop — Sản phẩm & Giá (ví dụ)</h2>
+          <div class="shop-grid">
+            <div class="shop-item">
+              <img src="https://resources.tottenhamhotspur.com/2025/kit-home-2025.jpg" alt="Home shirt">
+              <div>
+                <strong>Áo sân nhà 2025/26</strong>
+                <div class="meta">Elite: $98 · Stadium: $67</div>
+              </div>
+            </div>
+            <div class="shop-item">
+              <img src="https://resources.tottenhamhotspur.com/2025/water-bottle.jpg" alt="Bottle">
+              <div>
+                <strong>Bình nước chính hãng</strong>
+                <div class="meta">Giá ví dụ: $15</div>
+              </div>
+            </div>
+            <div class="shop-item">
+              <img src="https://resources.tottenhamhotspur.com/2025/hat.jpg" alt="Hat">
+              <div>
+                <strong>Mũ chính hãng</strong>
+                <div class="meta">Giá ví dụ: $28</div>
+              </div>
+            </div>
+            <div class="shop-item">
+              <img src="https://resources.tottenhamhotspur.com/2025/hoodie.jpg" alt="Hoodie">
+              <div>
+                <strong>Áo choàng/Hoodie</strong>
+                <div class="meta">Giá ví dụ: $62</div>
+              </div>
+            </div>
+          </div>
+          <p style="margin-top:10px;font-size:12px;color:#556">Lưu ý: giá chỉ là ví dụ (tham khảo từ cửa hàng chính thức). Có thể thay ảnh bằng ảnh thực tế từ shop chính thức.</p>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <footer style="padding:18px;text-align:center;color:#6b778d;font-size:13px">Fanpage demo — Trang chính thức của Tottenham Hotspur. Nội dung & hình ảnh lấy từ nguồn công khai để minh họa.</footer>
+
+</body>
+</html>
